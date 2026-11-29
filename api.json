@@ -1,0 +1,8 @@
+{
+  "flags": "-iE",
+  "patterns": [
+    "(api|v[0-9]+|graphql|rest|json)/",
+    "\\.(json|xml|yaml)(\\?|$)",
+    "/(api|v[0-9]+)/"
+  ]
+}
